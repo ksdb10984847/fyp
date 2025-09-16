@@ -17,7 +17,7 @@ export default function MainApp() {
 
           if (route.name === 'Home') {
             iconName = focused ? 'home' : 'home-outline';
-          } else if (route.name === 'Routes') {
+          } else if (route.name === 'Buses') {
             iconName = focused ? 'map' : 'map-outline';
           } else if (route.name === 'Tickets') {
             iconName = focused ? 'ticket' : 'ticket-outline';
@@ -45,7 +45,7 @@ export default function MainApp() {
       })}
     >
       <Tab.Screen name="Home" component={Home} />
-      <Tab.Screen name="Routes" component={Routes} />
+      <Tab.Screen name="Buses" component={Routes} />
       <Tab.Screen name="Tickets" component={Tickets} />
       <Tab.Screen name="Profile" component={Profile} />
     </Tab.Navigator>

@@ -6,6 +6,9 @@ import Login from './Login';
 import SignUp from './SignUp';
 import ForgotPassword from './ForgotPassword';
 import MainApp from './MainApp';
+import SeatSelection from './SeatSelection';
+import BookingSummary from './BookingSummary';
+import BookingStatus from './BookingStatus';
 
 const Stack = createStackNavigator();
 
@@ -30,7 +33,14 @@ function AppContent() {
     return <AuthStack />;
   }
 
-  return <MainApp />;
+  return (
+    <Stack.Navigator screenOptions={{ headerShown: false }}>
+      <Stack.Screen name="MainApp" component={MainApp} />
+      <Stack.Screen name="SeatSelection" component={SeatSelection} />
+      <Stack.Screen name="BookingSummary" component={BookingSummary} />
+      <Stack.Screen name="BookingStatus" component={BookingStatus} />
+    </Stack.Navigator>
+  );
 }
 
 export default function App() {
